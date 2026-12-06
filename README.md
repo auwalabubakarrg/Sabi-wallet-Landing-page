@@ -1,6 +1,6 @@
 # Sabi Wallet Landing Page
 
-🇳🇬 Nigeria's first non-custodial Bitcoin + Lightning wallet. Send sats as easily as you dash airtime. Receive like bank alert. Buy & sell BTC P2P, no KYC, no custody — just your money, your keys, forever. Built for the street, by the street.
+🇳🇬 Nigeria's first non-custodial Bitcoin + Lightning wallet. Naira-first balance, instant Lightning payments, VTU & bills, and proper seed phrase backup. No KYC, no custody: your keys, your coins. Download the latest APK from GitHub Releases.
 
 ## Features
 

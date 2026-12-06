@@ -1,4 +1,5 @@
 import "./AboutPage.css"
+import { APK_DOWNLOAD_URL, DOWNLOAD_NOTE, GITHUB_REPO } from "../config/site"
 
 const coreValues = [
   {
@@ -9,17 +10,17 @@ const coreValues = [
   {
     icon: "🇳🇬",
     title: "Made for Nigeria",
-    description: "Built in Kaduna, designed for Lagos, Kano, Port Harcourt, and beyond. Hausa, Yoruba, Igbo, Pidgin from day one."
+    description: "Built in Kaduna, designed for Lagos, Kano, Port Harcourt and beyond. Naira-first from day one, available in English and Hausa."
   },
   {
     icon: "⚡",
     title: "Lightning Fast",
-    description: "Powered by Breez SDK on Spark. Send sats instantly like WhatsApp messages. No channels, no liquidity hassle."
+    description: "Powered by Breez SDK on Spark. Send sats as easily as sending a message. No channels, no liquidity hassle."
   },
   {
-    icon: "👥",
-    title: "Social Recovery",
-    description: "No seed phrase anxiety. Pick 3 trusted contacts to help recover your wallet. Built for real life."
+    icon: "🔑",
+    title: "Seed Phrase Backup",
+    description: "A guided 12-word backup puts you in full control. Back it up once and restore your wallet on any device."
   }
 ]
 
@@ -38,9 +39,9 @@ const teamValues = [
 ]
 
 const roadmapItems = [
-  { phase: "Phase 1", title: "Foundation", status: "completed", items: ["Lightning wallet core", "Naira ↔ Sats display", "Basic send/receive", "MVP release on Google Play"] },
-  { phase: "Phase 2", title: "Growth", status: "current", items: ["Social recovery system", "P2P BTC/USDT trading", "VTU & Bills payments", "Multi-language support"] },
-  { phase: "Phase 3", title: "Scale", status: "upcoming", items: ["iOS App Store release", "Nostr integration & zaps", "Merchant tools", "Pan-African expansion"] }
+  { phase: "Phase 1", title: "Foundation", status: "completed", items: ["Lightning wallet core", "Naira ↔ Sats display", "Basic send/receive", "First public Android release"] },
+  { phase: "Phase 2", title: "Growth", status: "current", items: ["VTU & Bills payments", "Guided seed phrase backup", "English & Hausa support", "PIN & biometric security"] },
+  { phase: "Phase 3", title: "Scale", status: "upcoming", items: ["Google Play relaunch", "iOS App Store release", "USSD access", "Pan-African expansion"] }
 ]
 
 const AboutPage = () => (
@@ -143,7 +144,7 @@ const AboutPage = () => (
             <p>
               We&apos;re building for the mama selling tomatoes in Kano market who needs to receive
               payment from her son in London. For the young developer in Enugu who wants to earn
-              in sats. For every Nigerian tired of naira devaluation and bank wahala.
+              in sats. For every Nigerian tired of inflation and banking delays.
             </p>
           </div>
           <div className="team-values">
@@ -201,11 +202,11 @@ const AboutPage = () => (
             <h2>100% Open Source</h2>
             <p>
               Sabi Wallet is fully open source under the MIT license. We believe in transparency,
-              community contribution, and building in public. Verify don&apos;t trust.
+              community contribution, and building in public. Don&apos;t trust, verify.
             </p>
             <div className="opensource-buttons">
               <a
-                href="https://github.com/AuwalRG8/Sabi"
+                href={GITHUB_REPO}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary"
@@ -216,12 +217,12 @@ const AboutPage = () => (
                 View on GitHub
               </a>
               <a
-                href="https://play.google.com/store/apps/details?id=com.sabi.app"
+                href={APK_DOWNLOAD_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-secondary"
               >
-                Get on Play Store
+                Download APK
               </a>
             </div>
           </div>
@@ -234,16 +235,17 @@ const AboutPage = () => (
     <section className="about-cta-section">
       <div className="about-section-container">
         <div className="cta-content">
-          <h2>Ready to <span className="gradient-text">sabi</span> Bitcoin?</h2>
+          <h2>Ready to <span className="gradient-text">own</span> your Bitcoin?</h2>
           <p>Join thousands of Nigerians taking control of their financial future.</p>
           <a
-            href="https://play.google.com/store/apps/details?id=com.sabi.app"
+            href={APK_DOWNLOAD_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="cta-button"
           >
-            Get on Play Store
+            Download APK
           </a>
+          <p className="cta-note">{DOWNLOAD_NOTE}</p>
         </div>
       </div>
     </section>
