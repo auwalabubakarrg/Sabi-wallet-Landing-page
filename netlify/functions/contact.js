@@ -12,7 +12,17 @@ const headers = {
   "Content-Type": "application/json",
 }
 
-exports.handler = async (event) => {
+// Submitted values go into an HTML email, so escape them to prevent markup injection.
+const escapeHtml = (value = "") =>
+  String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;")
+
+// ES module export: package.json sets "type": "module", so CommonJS `exports` fails to bundle.
+export const handler = async (event) => {
   // Handle CORS preflight
   if (event.httpMethod === "OPTIONS") {
     return { statusCode: 200, headers, body: "" }
@@ -32,6 +42,11 @@ exports.handler = async (event) => {
         body: JSON.stringify({ error: "Name, email, and message are required" }),
       }
     }
+
+    const name = escapeHtml(payload.name)
+    const email = escapeHtml(payload.email)
+    const subject = escapeHtml(payload.subject || "No subject")
+    const message = escapeHtml(payload.message).replace(/\n/g, "<br>")
 
     // Send email using Resend API
     const resendApiKey = process.env.RESEND_API_KEY
@@ -58,12 +73,12 @@ exports.handler = async (event) => {
         subject: `[Sabi Contact] ${payload.subject || 'New message from ' + payload.name}`,
         html: `
           <h2>New Contact Form Submission</h2>
-          <p><strong>From:</strong> ${payload.name}</p>
-          <p><strong>Email:</strong> <a href="mailto:${payload.email}">${payload.email}</a></p>
-          <p><strong>Subject:</strong> ${payload.subject || 'No subject'}</p>
+          <p><strong>From:</strong> ${name}</p>
+          <p><strong>Email:</strong> <a href="mailto:${email}">${email}</a></p>
+          <p><strong>Subject:</strong> ${subject}</p>
           <hr>
           <h3>Message:</h3>
-          <p>${payload.message.replace(/\n/g, '<br>')}</p>
+          <p>${message}</p>
           <hr>
           <p style="color: #666; font-size: 12px;">Sent from Sabi Wallet contact form</p>
         `,
