@@ -46,10 +46,10 @@ const TermsPage = () => {
               <li><strong>Bitcoin/Lightning:</strong> Send/receive via QR or Lightning addresses.</li>
               <li><strong>P2P Trading:</strong> Peer-to-peer BTC/USDT trades with escrow – we facilitate but don&apos;t guarantee trades.</li>
               <li><strong>Nostr Integration:</strong> Social feed, zaps (Lightning tips), npub profiles.</li>
-              <li><strong>Social Recovery:</strong> Optional Shamir shares via Nostr DMs – you choose contacts.</li>
+              <li><strong>Seed Phrase Backup:</strong> A 12-word recovery phrase generated on your device. You are solely responsible for storing it safely.</li>
               <li><strong>VTU/Bills:</strong> Airtime, data, utility payments via integrated providers.</li>
               <li><strong>USSD Mode:</strong> Feature phone support (*333*777#) for basic functions.</li>
-              <li><strong>Multi-Language:</strong> English, Hausa, Yoruba, Pidgin.</li>
+              <li><strong>Multi-Language:</strong> English and Hausa.</li>
             </ul>
             <p className="terms-note">
               We do not charge fees for core features. Third-party providers (e.g., Lightning LSPs, VTU services) may charge.
@@ -123,11 +123,6 @@ const TermsPage = () => {
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="terms-footer">
-        <p>© 2025 Sabi Wallet. Made in Kaduna ❤️ for Nigeria 🇳🇬</p>
-      </footer>
     </div>
   );
 };

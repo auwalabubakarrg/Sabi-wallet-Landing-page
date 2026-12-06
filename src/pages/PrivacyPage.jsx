@@ -26,7 +26,7 @@ const PrivacyPage = () => {
             </p>
             <div className="privacy-highlight">
               <span className="privacy-highlight-icon">🔐</span>
-              <p>Your money na your money. Sovereign privacy first.</p>
+              <p>Your keys, your coins. Privacy comes first.</p>
             </div>
           </div>
 
@@ -42,9 +42,6 @@ const PrivacyPage = () => {
             <ul className="privacy-list">
               <li>
                 <strong>No Personal Data by Default:</strong> No email, phone, or KYC required.
-              </li>
-              <li>
-                <strong>Optional Data:</strong> If you use social recovery, we store encrypted contact npubs (local Hive only).
               </li>
               <li>
                 <strong>Device Data:</strong> Anonymous analytics (crashes, usage) via Firebase – opt-out in Settings.
@@ -152,11 +149,6 @@ const PrivacyPage = () => {
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="privacy-footer">
-        <p>© 2025 Sabi Wallet. Made in Kaduna ❤️ for Nigeria 🇳🇬</p>
-      </footer>
     </div>
   );
 };
