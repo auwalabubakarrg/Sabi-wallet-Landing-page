@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "../../../assets/images/Sabi Logo.png";
+import logo from "../../../assets/images/sabi-wordmark.svg";
 import { APK_DOWNLOAD_URL, DOWNLOAD_NOTE, GITHUB_REPO, LICENSE_URL, SOCIALS } from "../../config/site";
 import "./SiteFooter.css";
 
@@ -8,7 +8,7 @@ const SiteFooter = () => (
     <div className="container">
       <div className="site-footer__top">
         <div className="site-footer__brand">
-          <img src={logo} alt="Sabi" width="88" height="30" loading="lazy" />
+          <img src={logo} alt="Sabi" width="68" height="32" loading="lazy" />
           <p>
             A non-custodial Bitcoin and Lightning wallet, built in Nigeria. Open source under the MIT
             license.

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import logo from "../../../assets/images/Sabi Logo.png";
+import logo from "../../../assets/images/sabi-wordmark.svg";
 import { GITHUB_REPO } from "../../config/site";
 import { DownloadButton } from "./DownloadCta";
 import { IconClose, IconMenu } from "../icons";
@@ -43,7 +43,7 @@ const SiteHeader = () => {
     <header className={`site-header ${scrolled || open ? "is-solid" : ""}`}>
       <div className="container site-header__bar">
         <Link to="/" className="site-header__logo" aria-label="Sabi Wallet home">
-          <img src={logo} alt="Sabi" width="88" height="30" />
+          <img src={logo} alt="Sabi" width="68" height="32" />
         </Link>
 
         <nav className="site-header__nav" aria-label="Primary">
