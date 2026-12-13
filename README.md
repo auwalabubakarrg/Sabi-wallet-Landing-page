@@ -16,6 +16,10 @@ The marketing site for **Sabi Wallet**, a non-custodial Bitcoin and Lightning wa
 |---|---|
 | ![Self-custody statement](docs/screenshots/self-custody.png) | ![App screens and feature grid](docs/screenshots/showcase.png) |
 
+| Ecash (beta) | |
+|---|---|
+| ![Ecash section with the mint picker](docs/screenshots/ecash.png) | |
+
 | Mobile | About page |
 |---|---|
 | <img src="docs/screenshots/mobile-hero.png" alt="Mobile hero" width="300" /> | ![About page](docs/screenshots/about.png) |

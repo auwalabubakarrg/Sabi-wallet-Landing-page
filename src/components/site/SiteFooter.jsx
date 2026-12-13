@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "../../../assets/images/sabi-wordmark.svg";
+import logo from "../../../assets/images/sabi-wordmark-white.svg";
 import { APK_DOWNLOAD_URL, DOWNLOAD_NOTE, GITHUB_REPO, LICENSE_URL, SOCIALS } from "../../config/site";
 import "./SiteFooter.css";
 

@@ -2,19 +2,19 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  background: var(--orange);
-  color: #120a00;
+  background: #fff;
+  color: #0f0f0f;
   font-weight: 700;
   border-radius: 999px;
   white-space: nowrap;
-  box-shadow: 0 10px 30px -10px var(--orange-glow), inset 0 -2px 0 rgba(0, 0, 0, 0.12);
+  box-shadow: 0 10px 34px -12px rgba(255, 255, 255, 0.35);
   transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 .dl-btn:hover {
-  color: #120a00;
-  background: var(--orange-hover);
+  color: #0f0f0f;
+  background: #ececef;
   transform: translateY(-2px);
-  box-shadow: 0 16px 40px -12px var(--orange-glow), inset 0 -2px 0 rgba(0, 0, 0, 0.12);
+  box-shadow: 0 16px 44px -12px rgba(255, 255, 255, 0.42);
 }
 .dl-btn--lg {
   padding: 16px 28px;

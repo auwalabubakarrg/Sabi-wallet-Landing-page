@@ -33,6 +33,10 @@ const faqs = [
     a: "Your 12-word recovery phrase is the only way to restore your wallet if your phone is lost, stolen or damaged. Because Sabi is non-custodial, we cannot recover it for you. Write it on paper, keep it somewhere safe and offline, and never share it with anyone.",
   },
   {
+    q: "What is ecash, and who holds it?",
+    a: "Ecash (Cashu) is an optional, beta part of Sabi for small, private payments. Unlike the rest of your wallet, ecash is held by the mint that issued it, not by you or by Sabi. If a mint goes offline or shuts down, the ecash it issued can be lost. Keep small amounts and spread them across mints. You can hide Ecash in Settings if you don't want it.",
+  },
+  {
     q: "Do I need to verify my identity?",
     a: "No. Creating a Sabi wallet needs no account, email or ID.",
   },
