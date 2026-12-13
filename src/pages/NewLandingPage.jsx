@@ -8,8 +8,8 @@ import FinalCta from "../components/landing/FinalCta";
 import Faq from "../components/landing/Faq";
 import PhoneFrame from "../components/phone/PhoneFrame";
 import FeaturePhone from "../components/phone/FeaturePhone";
-import { BillsScreen, LightningScreen } from "../components/phone/screens";
-import { IconBolt, IconCheck } from "../components/icons";
+import { BillsScreen, EcashScreen, LightningScreen } from "../components/phone/screens";
+import { IconBolt, IconCheck, IconCoin } from "../components/icons";
 import "../components/landing/landing.css";
 
 const FloatCard = ({ className, tone, icon, title, sub }) => (
@@ -66,12 +66,35 @@ const NewLandingPage = () => (
 
     <FeatureSection
       index="03"
+      id="ecash"
+      eyebrow="Ecash"
+      badge="Beta"
+      title={["Ecash for", "small, private", "payments."]}
+      body="Ecash (Cashu) tokens move instantly and privately, for everyday amounts. They are issued by independent mints such as Minibits, Kashu and cashu.chat. You choose which mints to use and which one is your default."
+      points={[
+        "Blind signatures keep your payments private from the mint",
+        "Pick your mints, see each one's status and balance",
+        "Mints hold the bitcoin behind your ecash, so keep amounts small and spread them out",
+      ]}
+      tone="green"
+      visual={
+        <>
+          <PhoneFrame label="Ecash screen with the mint picker open">
+            <EcashScreen />
+          </PhoneFrame>
+          <FloatCard className="feature__float feature__float--tl" tone="neutral" icon={<IconCoin />} title="3 mints online" sub="Default: Minibits" />
+        </>
+      }
+    />
+
+    <FeatureSection
+      index="04"
       eyebrow="USSD access"
       badge="Coming soon"
+      reverse
       title={["No data?", "No problem."]}
       body="USSD access is on the way. Check your balance, send sats and buy airtime from any phone, even without an internet connection."
       points={["Works on feature phones", "No internet connection needed", "The same wallet, everywhere"]}
-      tone="orange"
       visual={<FeaturePhone />}
     />
 

@@ -1,5 +1,5 @@
 import PhoneFrame from "../phone/PhoneFrame";
-import { BillsScreen, HomeScreen, LightningScreen, SeedScreen } from "../phone/screens";
+import { BillsScreen, EcashScreen, HomeScreen, LightningScreen, SeedScreen } from "../phone/screens";
 import Reveal, { LineReveal } from "./Reveal";
 import { IconBolt, IconCode, IconKey, IconLock, IconPin, IconReceipt, IconRefresh, IconShield } from "../icons";
 
@@ -8,6 +8,7 @@ const screens = [
   { label: "Lightning", node: <LightningScreen /> },
   { label: "Backup", node: <SeedScreen step={1} /> },
   { label: "Bills", node: <BillsScreen /> },
+  { label: "Ecash", node: <EcashScreen /> },
 ];
 
 const grid = [

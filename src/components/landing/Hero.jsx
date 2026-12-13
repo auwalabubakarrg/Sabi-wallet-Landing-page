@@ -89,7 +89,7 @@ const Hero = () => {
           </motion.div>
 
           <motion.div {...float(0.9)} className="float-card hero__float hero__float--b">
-            <span className="float-card__icon tone-orange"><IconShield /></span>
+            <span className="float-card__icon tone-neutral"><IconShield /></span>
             <div>
               <strong>Keys on your device</strong>
               <span>100% self-custody</span>
